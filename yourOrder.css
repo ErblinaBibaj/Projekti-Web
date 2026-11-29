@@ -3,27 +3,66 @@
 }
 
 body {
-
     font-family: Arial, Helvetica, sans-serif;
-    justify-content: center;
-
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #ffe5eb;
 }
+
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 25px 40px;
+    background-color: #ffe5eb;
+}
+
+nav .icons {
+    width: 20px;
+    height: 20px;
+}
+
+nav .icons img {
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul li {
+    font-size: 20px;
+    text-transform: capitalize;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #8F3B4D;
+}
+
+
 
 .mainContainer {
     display: flex;
     justify-content: space-between;
-    height: 900px;
+    align-items: center;
+    height: 50vh;
     margin: auto;
-
-
-
+    width: 100%;
+    border-radius: 5px;
+    background-color: white;
 }
 
 .mainContainer .containerLogo {
-    margin-bottom: 20px;
+    display: flex;
     justify-content: space-between;
     margin-bottom: 30px;
-
 }
 
 .mainContainer .containerLogo img {
@@ -34,6 +73,7 @@ body {
 .mainContainer .pjesaDjatht {
     background-color: #ffe5eb;
     width: 30%;
+    height: 100%;
     display: flex;
 }
 
@@ -46,8 +86,8 @@ body {
 .mainContainer .pjesaMajt {
     background-color: #ffe5eb;
     width: 30%;
+    height: 100%;
     display: flex;
-
 }
 
 .mainContainer .pjesaMajt img {
@@ -58,10 +98,10 @@ body {
 
 .containerLogo {
     display: flex;
-
 }
 
 .pjesaMes {
+    display: flex;
     flex-direction: column;
     width: 30%;
     margin: auto;
@@ -75,10 +115,6 @@ body {
     margin: 5px;
     text-align: left;
     width: 35%;
- 
-} 
-.mainContainer .pjesaMes form input  p{
-    text-align: left;
 }
 
 .mainContainer .pjesaMes form textarea {
@@ -99,15 +135,75 @@ body {
 
 .inputs {
     display: flex;
-    gap:5px;
+    gap: 5px;
     margin: 10px;
-
 }
+
 .saveOrder {
     text-align: center;
     margin-top: 20px;
 }
 
-#textAreaId{
-    width: 50%;
+#textAreaId {
+    width: 30%;
+}
+
+
+
+
+footer {
+    background-color: #24262b;
+    padding: 25px 0;
+    width: 100%;
+    min-height: 20vh;
+    margin-top: auto;
+}
+
+footer .container .row {
+    display: flex;
+    column-gap: 43px;
+    justify-content: space-between;
+}
+
+footer .container .row .col ul li {
+    list-style: none;
+}
+
+footer .container .row .col ul {
+    list-style: none;
+}
+
+footer .container .row .col h4 {
+    text-transform: capitalize;
+    font-size: 20px;
+    padding-left: 25px;
+    padding-bottom: 20px;
+    color: #ffffff;
+}
+
+footer .container .row .col ul li a {
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 16px;
+    color: #bbbbbb;
+}
+
+footer .container .row .col .social-links a {
+    display: inline-block;
+    height: 40px;
+    width: 40px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    text-align: center;
+
+    border-radius: 50%;
+    padding: 7px 8px;
+}
+
+footer .container .row h4 {
+    padding-bottom: 10px;
+}
+
+footer .container .row h4 span {
+    border-bottom: 3px solid red;
 }
