@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    padding: 22px 8%;
+    background-color:rgb(226, 200, 200);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    font-size: 30px;
+    font-family: 'Playfair Display', serif;
+    color: rgba(245, 40, 74, 0.493);
+
+}
+img {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 30px;
+    font-weight: bold;
+    color: rgba(245, 40, 74, 0.493);
+}
+nav img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(158, 92, 103);
+    font-size: 20px;
+}
+
+nav a:hover {
+   color: rgba(245, 40, 74, 0.7);
+}
+
+
+.home {
+    background-image: url("bardhaCake.png");
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    gap: 40px;
+}
+
+.home-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px 0;
+    text-shadow: 1px 1 px 6px black;
+    color: #eee;
+}
+
+.home-description {
+    font-weight: 400;
+    font-size: 18px;
+    margin: 15px 0;
+    text-shadow: 1px 1 px 6px black;
+    color: #ffffff;
+}
+
+.orderNow {
+    padding: 10px 20px;
+    background-color: #e7798d;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+
+.footer {
+    background-color:rgb(226, 200, 200);
+    color: #572300ab;
+    padding: 60px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.3fr 1fr;
+    gap: 40px;
+    padding-bottom: 45px;
+}
+
+.footer-column h2 {
+    color: rgba(245, 40, 74, 0.7);
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.footer-column h3 {
+
+    font-size: 19px;
+    margin-bottom: 22px;
+    color: rgba(245, 40, 74, 0.7);
+}
+
+.footer-column p {
+    color: #75422e;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 8px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 13px;
+}
+
+.footer-column a {
+    color: #75422e;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-column a:hover {
+    color: #75422e;
+}
+
+.footer-bottom {
+    border-top: 1px solid #926666;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    color: #75422e;
+}
+
+@media (max-width: 768px) {
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+
+  
