@@ -9,8 +9,9 @@ html{
 header {
     display: flex;
     padding: 22px 8%;
-    background-color:rgb(226, 200, 200);
+    background-color:rgb(252, 242, 242);
 }
+
 
 nav {
     display: flex;
@@ -96,8 +97,8 @@ nav a:hover {
 
 
 .footer {
-    background-color:rgb(226, 200, 200);
-    color: #572300ab;
+    background-color:#493b37;
+    color: rgb(199, 164, 164);
     padding: 60px 8% 20px;
 }
 
@@ -109,7 +110,7 @@ nav a:hover {
 }
 
 .footer-column h2 {
-    color: rgba(245, 40, 74, 0.7);
+    color: rgba(255, 255, 255, 0.774);
     font-size: 27px;
     margin-bottom: 20px;
 }
@@ -118,11 +119,11 @@ nav a:hover {
 
     font-size: 19px;
     margin-bottom: 22px;
-    color: rgba(245, 40, 74, 0.7);
+    color: rgba(255, 255, 255, 0.774);
 }
 
 .footer-column p {
-    color: #75422e;
+    color: #bbbbbb;
     font-size: 13px;
     line-height: 1.9;
     margin-bottom: 8px;
@@ -137,18 +138,18 @@ nav a:hover {
 }
 
 .footer-column a {
-    color: #75422e;
+    color: #bbbbbb;
     text-decoration: none;
     font-size: 13px;
     transition: 0.3s;
 }
 
 .footer-column a:hover {
-    color: #75422e;
+    color: #bbbbbb;
 }
 
 .footer-bottom {
-    border-top: 1px solid #926666;
+    border-top: 1px solid #a89393;
     padding-top: 20px;
     display: flex;
     justify-content: space-between;
@@ -156,7 +157,7 @@ nav a:hover {
 
 .footer-bottom p {
     font-size: 12px;
-    color: #75422e;
+    color: #bbbbbb;
 }
 
 @media (max-width: 768px) {
