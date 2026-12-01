@@ -1,5 +1,7 @@
 *{
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 html{
@@ -8,15 +10,26 @@ html{
 
 header {
     display: flex;
+    width: 100%;
     padding: 22px 8%;
     background-color:rgb(255, 255, 255);
 }
-
 
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 100px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Playfair Display', serif;
+    color: rgba(34, 34, 34, 0.493);
 }
 
 nav h2 {
@@ -42,6 +55,8 @@ nav img {
 
 nav ul {
     display: flex;
+    justify-content: space-between;
+    align-items: center;
     gap: 25px;
     list-style: none;
 }
@@ -50,10 +65,72 @@ nav a {
     text-decoration: none;
     color: rgb(158, 92, 103);
     font-size: 20px;
+    transition: 0.3s;
 }
 
 nav a:hover {
    color: rgba(245, 40, 74, 0.7);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
+
+    header {
+        padding: 20px 4%;
+    }
+
+    nav h2 {
+        font-size: 25px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav h2 {
+        font-size: 23px;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        font-size: 28px;
+        color: rgb(158, 92, 103);
+        cursor: pointer;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+        padding: 20px 0;
+        text-align: center;
+    }
 }
 
 
