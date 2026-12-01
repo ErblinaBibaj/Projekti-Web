@@ -1,19 +1,49 @@
+
 * {
     margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
 }
-
 
 body {
-    background-color: #eec0c8;
-    justify-content: center;
-    align-items: center;
-    font-family: Arial, Helvetica, sans-serif;
-
+    margin: 0;
+    background-color: #FFEAEE;
+    height: 100vh;
     display: flex;
     flex-direction: column;
-    height: 100vh;
 }
 
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 25px 40px;
+}
+
+nav .icons {
+    width: 20px;
+    height: 20px;
+}
+
+nav .icons img {
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul li {
+    font-size: 20px;
+    text-transform: capitalize;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #8F3B4D;
+}
 
 h2 {
     text-align: center;
@@ -24,15 +54,13 @@ h2 {
 
 form {
     width: 300px;
-    height: 320px;
-    padding: 40px;
+    min-height: 320px;
+    padding: 30px;
     background-color: #F9629F;
     border-radius: 5px;
-    margin: 0;
-
+    margin: 20px auto;
     text-align: center;
-
-
+    box-sizing: border-box;
 }
 
 form input {
@@ -42,15 +70,17 @@ form input {
     border-radius: 7px;
     margin-bottom: 20px;
     width: 100%;
-
+    box-sizing: border-box;
 }
+
 form p {
     color: #a02456;
-    padding: 16px; 
+    padding: 16px;
     font-size: 18px;
 }
+
 form .buttonLogin {
-    margin-top: 30px;
+    margin-top: 20px;
     width: 50%;
     padding: 7px;
     margin-bottom: 20px;
@@ -58,11 +88,65 @@ form .buttonLogin {
     border: 1px solid #ef7ba9;
     background-color: #6e1a3b;
     color: white;
-
+    
 }
 
 form .container p {
     color: #a02456;
     font-size: 14px;
+}
+
+footer {
+    background-color: #24262b;
+    padding: 40px 60px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: auto;
+}
+
+footer .container .row {
+    display: flex;
+    column-gap: 43px;
+    justify-content: space-between;
+}
+
+footer .container .row .col ul li {
+    list-style: none;
+}
+
+footer .container .row .col ul {
+    list-style: none;
+}
+
+footer .container .row .col h4 {
+    text-transform: capitalize;
+    font-size: 20px;
+    padding-left: 25px;
+    padding-bottom: 20px;
+    color: #ffff;
+}
+
+footer .container .row .col ul li a {
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 16px;
+    color: #bbbbbb;
+}
+
+footer .container .row .col .social-links a {
+    display: inline-block;
+    height: 40px;
+    width: 40px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    margin: 0 10px 20px 0;
+    text-align: center;
+
+    border-radius: 50%;
+    padding: 7px 8px;
+}
+
+footer .container .row h4 {
+    padding-bottom: 10px;
 }
 

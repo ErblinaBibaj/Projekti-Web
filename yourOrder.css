@@ -1,7 +1,8 @@
 * {
     margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 }
-
 body {
     font-family: Arial, Helvetica, sans-serif;
     display: flex;
@@ -150,12 +151,11 @@ nav ul li a {
 
 
 
-
 footer {
     background-color: #24262b;
-    padding: 25px 0;
+    padding: 40px 60px;
     width: 100%;
-    min-height: 20vh;
+    box-sizing: border-box;
     margin-top: auto;
 }
 
@@ -178,7 +178,7 @@ footer .container .row .col h4 {
     font-size: 20px;
     padding-left: 25px;
     padding-bottom: 20px;
-    color: #ffffff;
+    color: #ffff;
 }
 
 footer .container .row .col ul li a {
@@ -189,13 +189,14 @@ footer .container .row .col ul li a {
 }
 
 footer .container .row .col .social-links a {
-    display: inline-block;
+
     height: 40px;
     width: 40px;
     background-color: rgba(255, 255, 255, 0.2);
     color: white;
+    margin: 0 10px 20px 0;
     text-align: center;
-
+  
     border-radius: 50%;
     padding: 7px 8px;
 }
@@ -204,6 +205,3 @@ footer .container .row h4 {
     padding-bottom: 10px;
 }
 
-footer .container .row h4 span {
-    border-bottom: 3px solid red;
-}

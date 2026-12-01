@@ -1,15 +1,18 @@
+
 * {
-    margin: auto 0;
+    margin: 0;
     font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
     margin: 0;
+    background-color: #FFEAEE;
 }
 
 nav {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     gap: 30px;
     padding: 25px 40px;
 }
@@ -17,19 +20,16 @@ nav {
 nav .icons {
     width: 20px;
     height: 20px;
-
 }
 
 nav .icons img {
     width: 100%;
-
 }
 
 nav ul {
     display: flex;
     gap: 30px;
     list-style: none;
-
 }
 
 nav ul li {
@@ -61,17 +61,8 @@ nav ul li a {
     text-align: center;
 }
 
-.pjesaNeMes .pjesaMesit h2 {
-    color: #8F3B4D;
-    text-transform: capitalize;
-
-}
-
-.pjesaNeMes .pjesaMesit h4 {
-    color: #8F3B4D;
-    text-transform: capitalize;
-}
-
+.pjesaNeMes .pjesaMesit h2,
+.pjesaNeMes .pjesaMesit h4,
 .pjesaNeMes .pjesaMesit p {
     color: #8F3B4D;
     text-transform: capitalize;
@@ -82,62 +73,53 @@ nav ul li a {
     height: 100%;
 }
 
-.pjesaNeMes .pjesaMajt img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-
-}
-
+.pjesaNeMes .pjesaMajt img,
 .pjesaNeMes .pjesaDjatht img {
     width: 100%;
     height: 100%;
     object-fit: contain;
 }
 
+
 .cards {
     display: flex;
     justify-content: space-between;
-
+    align-items: stretch;
+    gap: 15px;
     margin-top: 10px;
+    margin-bottom: 30px;
+    padding: 0 20px;
+    box-sizing: border-box;
     width: 100%;
-    height:50vh;
-
-
-
+    height: 50vh;
 
 }
 
 .cards .card {
     width: 25%;
-    height: 80%;
     background-color: #FD7F9933;
     border: 2px solid #FD7F9933;
     border-radius: 5px;
-    padding: 5px;
-
+    padding: 8px;
 }
 
 .cards .card img {
     width: 95%;
-    height: 70%;
+    height: 65%;
+    object-fit: cover;
     border-radius: 5px;
-    margin: 10px;
+    margin: 5px;
 }
+
 
 .order {
     display: flex;
     justify-content: space-between;
-    background-color: transparent;
-
-}
-
-.cards .card p {
-    color: #8F3B4D;
-    text-transform: capitalize;
+    align-items: center;
     background-color: transparent;
 }
 
+.cards .card p,
 .cards .card h3 {
     color: #8F3B4D;
     text-transform: capitalize;
@@ -145,22 +127,26 @@ nav ul li a {
 }
 
 .cards .card .order button {
-
     border: 1px solid #8F3B4D;
     background-color: #8F3B4D;
     color: white;
     width: 20%;
     padding: 5px;
-
     border-radius: 5px;
+  
 }
+
+.cards .card .order button:hover {
+    background-color: #FFEAEE;
+    color: #8F3B4D;
+}
+
 footer {
-
     background-color: #24262b;
-padding:25px 0;
+    padding: 40px 60px;
     width: 100%;
-    height: 15vh;
-
+    box-sizing: border-box;
+    margin-top: auto;
 }
 
 footer .container .row {
@@ -169,61 +155,43 @@ footer .container .row {
     justify-content: space-between;
 }
 
-
-
-
 footer .container .row .col ul li {
-    text-decoration: none;
     list-style: none;
 }
 
 footer .container .row .col ul {
     list-style: none;
-
 }
-
-
 
 footer .container .row .col h4 {
     text-transform: capitalize;
     font-size: 20px;
     padding-left: 25px;
-    color: #ffff;
- 
-
-
-}
-
-footer .container .row .col h4 {
     padding-bottom: 20px;
+    color: #ffff;
 }
 
 footer .container .row .col ul li a {
     text-decoration: none;
     text-transform: capitalize;
-
     font-size: 16px;
     color: #bbbbbb;
 }
 
 footer .container .row .col .social-links a {
+ 
     height: 40px;
     width: 40px;
     background-color: rgba(255, 255, 255, 0.2);
     color: white;
-  
+    margin: 0 10px 20px 0;
     text-align: center;
-    line-height: 40px;
+   
     border-radius: 50%;
-
     padding: 7px 8px;
-
 }
 
 footer .container .row h4 {
     padding-bottom: 10px;
 }
 
-footer .container .row h4 span {
-    border-bottom: 3px solid red;
-}
