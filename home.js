@@ -9,4 +9,5 @@ menuToggle.addEventListener("click", function() {
         navLinks.style.display = "flex";
     }
 
-});
+}
+);
