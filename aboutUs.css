@@ -260,9 +260,14 @@ footer .container .row h4 {
     }
 
     footer {
-        text-align: center;
         width: 100%;
+        padding: 20px 10px;
+        text-align: center;
     }
 
-
+    footer .container .row {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
 }
