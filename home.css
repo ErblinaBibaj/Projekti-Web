@@ -1,0 +1,267 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    width: 100%;
+    padding: 22px 8%;
+    background-color:rgb(255, 255, 255);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+    gap: 100px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Playfair Display', serif;
+    color: rgba(34, 34, 34, 0.493);
+}
+
+nav h2 {
+    font-size: 30px;
+    font-family: 'Playfair Display', serif;
+    color: rgba(245, 40, 74, 0.493);
+
+}
+
+img {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 30px;
+    font-weight: bold;
+    color: rgba(245, 40, 74, 0.493);
+}
+nav img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(158, 92, 103);
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+   color: rgba(245, 40, 74, 0.7);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
+
+    header {
+        padding: 20px 4%;
+    }
+
+    nav h2 {
+        font-size: 25px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav h2 {
+        font-size: 23px;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        font-size: 28px;
+        color: rgb(158, 92, 103);
+        cursor: pointer;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+        padding: 20px 0;
+        text-align: center;
+    }
+}
+
+
+.home {
+    background-image: url("bardhaCake.png");
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    gap: 40px;
+}
+
+.home-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px 0;
+    text-shadow: 1px 1 px 6px black;
+    color: #eee;
+}
+
+.home-description {
+    font-weight: 400;
+    font-size: 18px;
+    margin: 15px 0;
+    text-shadow: 1px 1 px 6px black;
+    color: #ffffff;
+}
+
+.orderNow {
+    padding: 10px 20px;
+    background-color: #e7798d;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+
+.footer {
+    background-color:#493b37;
+    color: rgb(199, 164, 164);
+    padding: 60px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.3fr 1fr;
+    gap: 40px;
+    padding-bottom: 45px;
+}
+
+.footer-column h2 {
+    color: rgba(255, 255, 255, 0.774);
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.footer-column h3 {
+
+    font-size: 19px;
+    margin-bottom: 22px;
+    color: rgba(255, 255, 255, 0.774);
+}
+
+.footer-column p {
+    color: #bbbbbb;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 8px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 13px;
+}
+
+.footer-column a {
+    color: #bbbbbb;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-column a:hover {
+    color: #bbbbbb;
+}
+
+.footer-bottom {
+    border-top: 1px solid #a89393;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    color: #bbbbbb;
+}
+
+@media (max-width: 768px) {
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+
+  

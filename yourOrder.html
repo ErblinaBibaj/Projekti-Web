@@ -1,103 +1,124 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+
     <title>Create your order</title>
     <link rel="stylesheet" href="yourOrder.css">
 </head>
 
 <body>
-    <nav>
-        <div class="icons">
-            <a href="home.html">
-                <img src="images/left-arrow.png" alt="">
-            </a>
-           
-        </div>
-        <ul>
-           <li><a href="home.html">Home</a></li>
-           <li><a href="cakes.html">cakes</a></li>
-           <li><a href="contact.html">contact</a></li>
-           <li><a href="aboutUs.html">about us</a></li>
-           <li><a href="login.html">Log in</a></li>
-        </ul>
-    </nav>
-    <div class="mainContainer">
-        <div class="pjesaMajt">
-            <img src="images/cake.png">
-        </div>
-        <div class="pjesaMes">
-            <div class="containerLogo">
-                <img src="images/logo.png" alt="">
-                <h2> Create your order </h2>
-                <img src="images/logo.png" alt="">
+
+    <header>
+        <nav>
+            <div class="icons">
+                <a href="home.html">
+                    <img src="images/logo.png" alt="Back">
+                </a>
             </div>
 
-            <form action="">
-                <div class="inputs">
-                    <p>Name:</p>
-                    <input type="text" name="" id="">
-                    <p>Surname:</p>
-                    <input type="text">
-                </div>
-                <div class="inputs">
-                    <p>Number:</p>
-                    <input type="number" name="" id="">
-                    <p>Amount:</p>
-                    <input type="number" name="" id="">
-                </div>
-                <div class="inputs">
-                    <p>Place:</p>
-                    <input type="text" id="PlaceId">
-                    <p>Street:</p>
-                    <input type="text" name="" id="">
-                </div>
-                <div class="inputs">
-                    <p>Home Number:</p>
-                    <input type="text" id="homeNumberId">
-                </div>
-                <div class="inputs">
-                    <p>Describe your order:</p>
-                
-                    <textarea name="" id="textAreaId"></textarea>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="cakes.html">cakes</a></li>
+                <li><a href="contact.html">contact</a></li>
+                <li><a href="aboutUs.html">about us</a></li>
+                <li><a href="login.html">Log in</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="mainContainer">
+
+            <aside class="pjesaMajt">
+                <img src="images/cake.png" alt="Cake">
+            </aside>
+
+            <article class="pjesaMes">
+
+                <div class="containerLogo">
+                    <img src="images/logo.png" alt="Logo">
+                    <h2>Create your order</h2>
+                    <img src="images/logo.png" alt="Logo">
                 </div>
 
-                <div class="saveOrder">
-                    <button class="saveOrderButton"> Save Order</button>
-                </div>
-            </form>
-        </div>
+                <form action="">
 
-        <div class="pjesaDjatht">
-            <img src="images/cake.png">
-        </div>
+                    <div class="inputs">
+                        <p>Name:</p>
+                        <input type="text">
+                        <p>Surname:</p>
+                        <input type="text">
+                    </div>
 
-    </div>
+                    <div class="inputs">
+                        <p>Number:</p>
+                        <input type="number">
+                        <p>Amount:</p>
+                        <input type="number">
+                    </div>
+
+                    <div class="inputs">
+                        <p>Place:</p>
+                        <input type="text" id="PlaceId">
+                        <p>Street:</p>
+                        <input type="text">
+                    </div>
+
+                    <div class="inputs">
+                        <p>Home Number:</p>
+                        <input type="text" id="homeNumberId">
+                    </div>
+
+                    <div class="inputs">
+                        <p>Describe your order:</p>
+                        <textarea id="textAreaId"></textarea>
+                    </div>
+
+                    <div class="saveOrder">
+                        <button class="saveOrderButton">Save Order</button>
+                    </div>
+
+                </form>
+            </article>
+
+            <aside class="pjesaDjatht">
+                <img src="images/cake.png" alt="Cake">
+            </aside>
+
+        </section>
+    </main>
+
     <footer>
         <div class="container">
             <div class="row">
+
                 <div class="col">
                     <h4>bardha's cake</h4>
                 </div>
+
                 <div class="col">
                     <h4>Privacy</h4>
                     <ul>
                         <li><a href="#">Term of use</a></li>
                         <li><a href="#">privacy policy</a></li>
                         <li><a href="#">cookies</a></li>
-                       
                     </ul>
                 </div>
+
                 <div class="col">
-                    <h4> services</h4>
+                    <h4>services</h4>
                     <ul>
                         <li><a href="#">shop</a></li>
                         <li><a href="#">order ahead</a></li>
                         <li><a href="#">menu</a></li>
                     </ul>
                 </div>
+
                 <div class="col">
                     <h4>About us</h4>
                     <ul>
@@ -106,19 +127,19 @@
                         <li><a href="#">our story</a></li>
                     </ul>
                 </div>
+
                 <div class="col">
                     <h4>follow us</h4>
                     <div class="social-links">
                         <a href="#"><i class="fab fa-facebook-f"></i></a>
                         <a href="#"><i class="fab fa-twitter"></i></a>
                         <a href="#"><i class="fab fa-instagram"></i></a>
-
-
                     </div>
                 </div>
+
             </div>
         </div>
     </footer>
-</body>
 
+</body>
 </html>

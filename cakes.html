@@ -4,95 +4,145 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+
     <link rel="stylesheet" href="cakes.css">
     <title>Cakes</title>
 </head>
 
 <body>
-    <nav>
-        <div class="icons">
-            <a href="home.html">
-                <img src="images/left-arrow.png" alt="">
-            </a>
-           
-        </div>
-        <ul>
-           <li><a href="home.html">Home</a></li>
-           <li><a href="cakes.html">cakes</a></li>
-           <li><a href="contact.html">contact</a></li>
-           <li><a href="aboutUs.html">about us</a></li>
-           <li><a href="login.html">Log in</a></li>
-        </ul>
-    </nav>
-    <div class="pjesaNeMes">
-        <div class="pjesaMajt">
-            <img src="images/logo.png" alt="">
-        </div>
-        <div class="pjesaMesit">
-            <h2> Welcome to</h2>
-            <h4>House of Cake & Coffee </h4>
-            <p>we are here to serve the best to you!</p>
-            <h2>our special cakes</h2>
-            <p>Order and enjoy </p>
-        </div>
-        <div class="pjesaDjatht">
-            <img src="images/photo.png" alt="">
-        </div>
-    </div>
-    <div class="cards">
-        <div class="card">
-            <img src="images/milkaCake.png" alt="">
-          <h3>Milka Cake </h3>
-            <p>the fantastic taste of milka chocolate! for unforgettable moments of sweetness.</p>
-            <div class="order">
-                <h3>13 euro</h3>
-                <button>order now</button>
 
+    <header>
+        <nav>
+            <div class="icons">
+                <a href="home.html">
+                    <img src="images/logo.png" alt="">
+                </a>
             </div>
-        </div>
-        <div class="card">
-            <img src="images/ForestFruitCake.png" alt="">
-            <h3>Forest Fruit Cake</h3>
-            <p>the iconic taste of forest fruits. everyone must taste this!</p>
-            <div class="order">
-                <h3>13 euro</h3>
-                <button>order now</button>
 
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="cakes.html">cakes</a></li>
+                <li><a href="contact.html">contact</a></li>
+                <li><a href="aboutUs.html">about us</a></li>
+                <li><a href="login.html">Log in</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="pjesaNeMes">
+            <div class="pjesaMajt">
+                <img src="images/logo.png" alt="">
             </div>
-        </div>
-        <div class="card">
-            <img src="images/rafaeloCake.png" alt="">
-            <h3> Rafello Cake</h3>
-            <p>the fantastic taste of Rafaelo Chocolates. both in appearance and in taste!</p>
-            <div class="order">
-                <h3> 13 euro</h3>
-                <button>order now</button>
+
+            <div class="pjesaMesit">
+                <h2>Welcome to</h2>
+                <h4>House of Cake & Coffee</h4>
+                <p>we are here to serve the best to you!</p>
+                <h2>our special cakes</h2>
+                <p>Order and enjoy</p>
             </div>
-        </div>
-    </div>
+
+            <div class="pjesaDjatht">
+                <img src="images/photo.png" alt="">
+            </div>
+        </section>
+
+        <section class="cards">
+
+            <article class="card">
+                <img src="images/milkaCake.png" alt="">
+                <h3>Milka Cake</h3>
+                <p>the fantastic taste of milka chocolate! for unforgettable moments of sweetness.</p>
+
+                <div class="order">
+                    <h3>13 euro</h3>
+                    <button>order now</button>
+                </div>
+
+
+            </article>
+
+            <article class="card">
+                <img src="images/ForestFruitCake.png" alt="">
+                <h3>Forest Fruit Cake</h3>
+                <p>the iconic taste of forest fruits. everyone must taste this!</p>
+
+                <div class="order">
+                    <h3>13 euro</h3>
+                    <button>order now</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="images/rafaeloCake.png" alt="">
+                <h3>Rafello Cake</h3>
+                <p>the fantastic taste of Rafaelo Chocolates. both in appearance and in taste!</p>
+
+                <div class="order">
+                    <h3>13 euro</h3>
+                    <button>order now</button>
+                </div>
+            </article>
+
+        </section>
+        <section>
+            <article>
+                <div class="slider">
+                    <div class="sliders">
+                        <img src="images/coko-vanile-cake.png" alt="">
+                        <h3>Coko Vanile Cake</h3>
+                        <p>the best taste of the combination of three flavors,unforgettable! </p>
+                        <h3>15 euro</h3>
+                    </div>
+                    <div class="sliders">
+                        <img src="images/creamyCake.png" alt="">
+                        <h3>Creamy cake</h3>
+                        <p>the fantastic taste of cream cake.filled in with love! </p>
+                        <h3>20 euro</h3>
+                    </div>
+                    <div class="sliders"> <img src="images/strawberryCake.png" alt="">
+                        <h3>strawberry cake</h3>
+                        <p>if you are a fan of strawberry dont walt and order now </p>
+                        <h3>15 euro</h3>
+
+                    </div>
+                    <button class="prev" onclick="plusSlides(-1)">❮</button>
+                    <button class="next" onclick="plusSlides(1)">❯</button>
+            </article>
+        </section>
+
+    </main>
+
+
     <footer>
         <div class="container">
             <div class="row">
+
                 <div class="col">
                     <h4>bardha's cake</h4>
                 </div>
+
                 <div class="col">
                     <h4>Privacy</h4>
                     <ul>
                         <li><a href="#">Term of use</a></li>
                         <li><a href="#">privacy policy</a></li>
                         <li><a href="#">cookies</a></li>
-                       
                     </ul>
                 </div>
+
                 <div class="col">
-                    <h4> services</h4>
+                    <h4>services</h4>
                     <ul>
                         <li><a href="#">shop</a></li>
                         <li><a href="#">order ahead</a></li>
                         <li><a href="#">menu</a></li>
                     </ul>
                 </div>
+
                 <div class="col">
                     <h4>About us</h4>
                     <ul>
@@ -101,19 +151,20 @@
                         <li><a href="#">our story</a></li>
                     </ul>
                 </div>
+
                 <div class="col">
                     <h4>follow us</h4>
                     <div class="social-links">
                         <a href="#"><i class="fab fa-facebook-f"></i></a>
                         <a href="#"><i class="fab fa-twitter"></i></a>
                         <a href="#"><i class="fab fa-instagram"></i></a>
-
-
                     </div>
                 </div>
+
             </div>
         </div>
     </footer>
+    <script src="cakes.js"></script>
 </body>
 
 </html>
