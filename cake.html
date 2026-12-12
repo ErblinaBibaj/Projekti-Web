@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cake.css">
+    <title>Cakes</title>
+</head>
+
+<body>
+
+<header class="site-header" id="siteHeader">
+    <nav>
+      <a href="home.html" class="brand">
+        <img src="logo.png" alt="logo">
+        <h2>Bardha's Cake</h2>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="cake.html">Our Cakes</a></li>
+       <!--<li><a href="yourorder.html">How to Order</a></li> --> 
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Shporta">
+          🛒<span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menuja">☰</button>
+      </div>
+    </nav>
+  </header>
+
+    <section class="section" id="torta">
+      <div class="wrap">
+        <h2>Tortat tona</h2>
+        <div class="products">
+
+          <article class="product">
+            <img src="frutamali.png" alt="Tortë me fruta mali">
+            <h3>Tortë me fruta mali</h3>
+            <p>Fruta mali, krem vanilje, luleshtrydhe të freskëta.</p>
+            <div class="product-bottom">
+              <span class="price">15 €</span>
+              <button class="add-btn" data-name="Tortë me fruta mali" data-price="15" aria-label="Shto në shportë">+</button>
+            </div>
+          </article>
+
+          <article class="product">
+            <img src="milkaCake.png" alt="Tortë me çokollatë">
+            <h3>Tortë me çokollatë</h3>
+            <p>Tre shtresa çokollate milka.</p>
+            <div class="product-bottom">
+              <span class="price">17 €</span>
+              <button class="add-btn" data-name="Tortë me çokollatë" data-price="17" aria-label="Shto në shportë">+</button>
+            </div>
+          </article>
+
+          <article class="product">
+            <img src="rafaeloCake.png" alt="Rafaelo">
+            <h3>Rafaelo</h3>
+            <p>Me tre lloje qumështi dhe karamel.</p>
+            <div class="product-bottom">
+              <span class="price">20 € / copa</span>
+              <button class="add-btn" data-name="Rafaelo" data-price="20" aria-label="Shto në shportë">+</button>
+            </div>
+
+          </article>
+            <article class="product">
+            <img src="lotus.png" alt="Lotus">
+            <h3>Lotus</h3>
+            <p>Me krem karamel dhe copëza biskotash Lotus.</p>
+            <div class="product-bottom">
+              <span class="price">20 € / copa</span>
+              <button class="add-btn" data-name="Lotus" data-price="20" aria-label="Shto në shportë">+</button>
+            </div>
+          </article> 
+
+          <article class="product">
+            <img src="fistek.png" alt="Fistek">
+            <h3>Fistek</h3>
+            <p>Me krem fisteku dhe copëza çokollate.</p>
+            <div class="product-bottom">
+              <span class="price">20 € / copa</span>
+              <button class="add-btn" data-name="Fistek" data-price="20" aria-label="Shto në shportë">+</button>
+            </div>
+          </article> 
+
+           <article class="product">
+            <img src="jaffa.png" alt="Jaffa">
+            <h3>Jaffa</h3>
+            <p>Me krem çokollate dhe copëza biskotash Jaffa.</p>
+            <div class="product-bottom">
+              <span class="price">20 € / copa</span>
+              <button class="add-btn" data-name="Jaffa" data-price="20" aria-label="Shto në shportë">+</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  <footer class="footer">
+
+    <div class="footer-content">
+
+      <div class="footer-column">
+        <h2>Bardha's Cake</h2>
+        <p>
+        Momente të ëmbla, të bëra të veçanta.
+        Zbuloni tortat tona të shijshme,
+        të përgatitura me dashuri dhe përbërës të freskët.
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="cake.html">Our Cakes</a></li>
+          <li><a href="yourorder.html">How to Order</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Contact Information</h3>
+        <p>Email: bardhascake@gmail.com</p>
+        <p>Phone: +383 49 505 324</p>
+        <p>Location: Kosovë</p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <ul>
+          <li><a href="https://www.instagram.com/bardhas_cake/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/bardhascake/">Facebook</a></li>
+          <li><a href="https://www.tiktok.com/@bardhascake">TikTok</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Bardha's Cake. All Rights Reserved.</p>
+      <p>Made with love ♡</p>
+    </div>
+
+  </footer>
+
+  <!-- Shporta -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Shporta">
+    <div class="cart-head">
+      <h3>Shporta</h3>
+      <button class="cart-close" id="cartClose" aria-label="Mbyll">x</button>
+    </div>
+    <ul class="cart-items" id="cartItems"></ul>
+    <div class="cart-foot">
+      <div class="cart-total">
+        <span>Totali</span>
+        <strong id="cartTotal">0.00 €</strong>
+      </div>
+      <button class="btn cart-order" id="cartOrder">Vazhdo me porosinë</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+<script src="cake.js"></script>
+</body>
+
+</html>

@@ -1,357 +1,113 @@
-
 * {
     margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    background-color: #ffe5eb;
-}
 
-
-header {
-    width: 100%;
-    padding: 20px 5%;
-    background-color: white;
-    text-transform: capitalize;
-}
-
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-    gap: 20px;
-}
-
-nav .icons img {
-    width: 70px;
-    height: 70px;
-    object-fit: contain;
-}
-
-img {
-    max-width: 100%;
-    display: block;
-}
-
-nav ul {
-    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
     justify-content: center;
-    align-items: center;
-    gap: 25px;
-    list-style: none;
-}
 
-nav a {
-    text-decoration: none;
-    color: rgb(158, 92, 103);
-    font-size: 18px;
-    transition: 0.3s;
-}
-
-nav a:hover {
-    color: rgba(245, 40, 74, 0.7);
-}
-
-
-main {
-    flex: 1;
-    display: flex;
 }
 
 .mainContainer {
     display: flex;
     justify-content: space-between;
-    align-items: stretch;
-    width: 100%;
-    min-height: 50vh;
+    height: 900px;
+    margin: auto;
+
+
+
 }
 
+.mainContainer .containerLogo {
+    margin-bottom: 20px;
+    justify-content: space-between;
+    margin-bottom: 30px;
 
-.mainContainer .pjesaMajt,
+}
+
+.mainContainer .containerLogo img {
+    width: 60px;
+    height: 70px;
+}
+
 .mainContainer .pjesaDjatht {
-    width: 30%;
     background-color: #ffe5eb;
+    width: 30%;
     display: flex;
-    justify-content: center;
-    align-items: center;
 }
 
-.mainContainer .pjesaMajt img,
 .mainContainer .pjesaDjatht img {
     width: 90%;
     height: 50%;
-    object-fit: contain;
+    margin: auto;
 }
 
-
-.pjesaMes {
+.mainContainer .pjesaMajt {
+    background-color: #ffe5eb;
+    width: 30%;
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 40%;
-    padding: 20px;
-    background-color: white;
+
+}
+
+.mainContainer .pjesaMajt img {
+    width: 90%;
+    height: 50%;
+    margin: auto;
 }
 
 .containerLogo {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-    margin-bottom: 35px;
-    gap: 10px;
+
 }
 
-.containerLogo img {
-    width: 50px;
-    height: 60px;
-    object-fit: contain;
-}
-
-.containerLogo h2 {
-    font-size: 25px;
-    text-align: center;
-}
-
-.pjesaMes form {
-    width: 100%;
-}
-
-.inputs {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr) auto minmax(0, 1fr);
-    align-items: center;
-    gap: 8px;
-    margin: 15px 0;
-}
-
-.inputs p {
-    white-space: nowrap;
+.pjesaMes {
+    flex-direction: column;
+    width: 30%;
+    margin: auto;
 }
 
 .mainContainer .pjesaMes form input {
     background-color: #ffe5eb;
     border-radius: 5px;
     border: 1px solid #ffe5eb;
-    padding: 8px;
-    width: 100%;
-    min-width: 0;
+    padding: 5px;
+    margin: 5px;
+    text-align: left;
+    width: 35%;
+ 
+} 
+.mainContainer .pjesaMes form input  p{
+    text-align: left;
 }
 
 .mainContainer .pjesaMes form textarea {
     background-color: #ffe5eb;
     border-radius: 5px;
     border: 1px solid #ffe5eb;
-    padding: 8px;
-    width: 100%;
-    min-height: 45px;
-    resize: vertical;
-}
-
-.saveOrder {
-    text-align: center;
-    margin-top: 20px;
+    padding: 5px;
+    margin: 5px;
 }
 
 .mainContainer .pjesaMes form button {
     background-color: #ffe5eb;
     border-radius: 5px;
     border: 1px solid #ffe5eb;
-    padding: 10px;
-    cursor: pointer;
+    padding: 8px;
+    margin: 5px;
 }
 
-.mainContainer .pjesaMes form button:hover {
-    background-color: #f8cbd7;
-}
-
-#textAreaId {
-    width: 100%;
-}
-
-
-footer {
-    background-color: #24262b;
-    padding: 40px 60px;
-    width: 100%;
-    margin-top: auto;
-}
-
-footer .container .row {
+.inputs {
     display: flex;
-    column-gap: 43px;
-    justify-content: space-between;
-}
+    gap:5px;
+    margin: 10px;
 
-footer .container .row .col ul {
-    list-style: none;
 }
-
-footer .container .row .col h4 {
-    text-transform: capitalize;
-    font-size: 20px;
-    padding-left: 25px;
-    padding-bottom: 20px;
-    color: white;
-}
-
-footer .container .row .col ul li a {
-    text-decoration: none;
-    text-transform: capitalize;
-    font-size: 16px;
-    color: #bbbbbb;
-}
-
-footer .container .row .col .social-links a {
-    display: inline-block;
-    height: 40px;
-    width: 40px;
-    background-color: rgba(255, 255, 255, 0.2);
-    color: white;
-    margin: 0 10px 20px 0;
+.saveOrder {
     text-align: center;
-    border-radius: 50%;
-    padding: 7px 8px;
+    margin-top: 20px;
 }
 
-/* Tablet */
-@media screen and (max-width: 1024px) {
-
-    header {
-        padding: 15px 3%;
-    }
-
-    nav ul {
-        gap: 15px;
-    }
-
-    nav a {
-        font-size: 16px;
-    }
-
-    .mainContainer .pjesaMajt,
-    .mainContainer .pjesaDjatht {
-        width: 25%;
-    }
-
-    .pjesaMes {
-        width: 50%;
-        padding: 15px;
-    }
-
-    .containerLogo h2 {
-        font-size: 21px;
-    }
-
-    .inputs {
-        gap: 6px;
-    }
-
-    .inputs p {
-        font-size: 14px;
-    }
-
-    footer {
-        padding: 30px 25px;
-    }
-
-    footer .container .row {
-        flex-wrap: wrap;
-        gap: 25px;
-    }
-}
-
-/* Telefon */
-@media screen and (max-width: 600px) {
-
-    header {
-        padding: 15px;
-    }
-
-    nav {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-        padding: 0;
-    }
-
-    nav a {
-        font-size: 15px;
-    }
-
-    .mainContainer {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .mainContainer .pjesaMajt,
-    .mainContainer .pjesaDjatht {
-        width: 100%;
-        height: 150px;
-    }
-
-    .mainContainer .pjesaMajt img,
-    .mainContainer .pjesaDjatht img {
-        width: 65%;
-        height: 100%;
-    }
-
-    .pjesaMes {
-        width: 100%;
-        padding: 20px 15px;
-    }
-
-    .containerLogo {
-        margin-bottom: 20px;
-    }
-
-    .containerLogo h2 {
-        font-size: 20px;
-    }
-
-    .containerLogo img {
-        width: 40px;
-        height: 50px;
-    }
-
-    .inputs {
-        grid-template-columns: auto minmax(0, 1fr);
-        gap: 10px;
-        margin: 15px 0;
-    }
-
-    .inputs p {
-        font-size: 14px;
-    }
-
-    .mainContainer .pjesaMes form input,
-    .mainContainer .pjesaMes form textarea {
-        width: 100%;
-    }
-
-    footer {
-        padding: 30px 20px;
-    }
-
-    footer .container .row {
-        flex-direction: column;
-        gap: 25px;
-    }
-
-    footer .container .row .col h4 {
-        padding-left: 0;
-    }
+#textAreaId{
+    width: 50%;
 }

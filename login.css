@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -10,15 +11,13 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
-    padding: 15px;
+    height: 100vh;
 }
 
 .container {
     background: white;
     padding: 30px;
     width: 320px;
-    max-width: 100%;
     border-radius: 15px;
     text-align: center;
 }
@@ -43,8 +42,8 @@ button {
     color: white;
     border: none;
     border-radius: 7px;
+    cursor: pointer;
     margin-top: 10px;
-
 }
 
 button:hover {
@@ -53,41 +52,4 @@ button:hover {
 
 #message {
     margin-top: 12px;
-}
-
-
-
-
-@media screen and (max-width: 1024px) {
-    .container {
-        width: 100%;
-        padding: 25px;
-    }
-}
-
-
-
-
-@media screen and (max-width: 480px) {
-    body {
-        padding: 15px;
-    }
-
-    .container {
-        width: 100%;
-        max-width: 350px;
-        padding: 20px;
-    }
-
-    h2 {
-        font-size: 22px;
-    }
-
-    input {
-        padding: 11px;
-    }
-
-    button {
-        padding: 11px;
-    }
 }
